@@ -13,3 +13,4 @@ _Welcome to the Clutch wiki!_
 3. Get cracking!
 
 _For documentation on the configuration settings, visit [[Configuration Settings]]_
+_Scripting documentation [[Scripting]]_
