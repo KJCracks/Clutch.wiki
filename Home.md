@@ -14,4 +14,4 @@ _Welcome to the Clutch wiki!_
 
 _For documentation on the configuration settings, visit [[Configuration Settings]]_
 
-_Scripting documentation [[Scripting]]_
+_ForScripting documentation, visit [[Scripting]]_
