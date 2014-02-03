@@ -1,4 +1,4 @@
-## Welcome to the Clutch wiki!
+_Welcome to the Clutch wiki!_
 
 **Latest Clutch version: [1.4.0](https://github.com/KJCracks/Clutch/releases/tag/1.4.0)**
 
