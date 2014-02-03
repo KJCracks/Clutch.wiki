@@ -14,4 +14,4 @@
 
 3. Get cracking!
 
-_For documentation on the configuration settings, visit [Configuration Settings] _
+_For documentation on the configuration settings, visit [[Configuration Settings]] _
