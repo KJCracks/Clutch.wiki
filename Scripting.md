@@ -1,3 +1,6 @@
+
+***
+
 ### Pre-cracking
 
 You can modify Clutch's configuration on the fly.
@@ -22,3 +25,7 @@ The following variables will be imported into the script's environment
 * `MinimumOSVersion="7.0"`
 * `ApplicationVersion="1.0"`
 * `IPAPath="/var/root/Documents/Cracked/Instadoge-v1.0-ttwj-iOS7.0-(Clutch-1.4).ipa"`
+
+
+### Sample
+[RastiClutch](https://gist.github.com/ttwj/8771034) uses these scripting functionalities, do use it as a reference for your future scripts!
