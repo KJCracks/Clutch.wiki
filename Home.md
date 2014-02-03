@@ -8,10 +8,8 @@ _Welcome to the Clutch wiki!_
 
 ## Getting started
 
-1. Download Clutch and move it to /usr/bin, remember to chmod 775 /usr/bin/Clutch!
-
-2. Run the configuration utility Clutch -c
-
+1. Download Clutch and move it to /usr/bin, remember to `chmod 775 /usr/bin/Clutch`!
+2. Run the configuration utility `Clutch -c`
 3. Get cracking!
 
 _For documentation on the configuration settings, visit [[Configuration Settings]]_
