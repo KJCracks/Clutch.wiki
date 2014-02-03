@@ -1,4 +1,3 @@
-
 ***
 
 _Welcome to the Clutch wiki!_
@@ -18,3 +17,7 @@ _Welcome to the Clutch wiki!_
 _For documentation on the configuration settings, visit [[Configuration Settings]]_
 
 _For scripting documentation, visit [[Scripting]]_
+
+### Support
+
+Open an issue or contact us on irc.rizon.net #clutch
