@@ -1,1 +1,17 @@
-Welcome to the Clutch wiki!
+## Welcome to the Clutch wiki!
+
+**Latest Clutch version: [1.4.0](https://github.com/KJCracks/Clutch/releases/tag/1.4.0)**
+
+**Latest Clutch development version: none**
+
+
+
+## Getting started
+
+1. Download Clutch and move it to /usr/bin, remember to chmod 775 /usr/bin/Clutch!
+
+2. Run the configuration utility Clutch -c
+
+3. Get cracking!
+
+_For documentation on the configuration settings, visit [Configuration Settings] _
