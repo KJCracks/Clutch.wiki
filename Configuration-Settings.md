@@ -1,5 +1,3 @@
-# Configuration settings
-
 ### UseOverdrive
 
 Attaches Overdrive to binary, Overdrive dylib must be placed at /etc/clutch/overdrive.dylib. This also acts as  a form of credit protection as the dylib will be renamed to your cracker name. Attempts at removing the dylib will crash the app
