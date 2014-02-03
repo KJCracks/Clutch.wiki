@@ -1,3 +1,6 @@
+
+***
+
 _Welcome to the Clutch wiki!_
 
 **Latest Clutch version: [1.4.0](https://github.com/KJCracks/Clutch/releases/tag/1.4.0)**
@@ -14,4 +17,4 @@ _Welcome to the Clutch wiki!_
 
 _For documentation on the configuration settings, visit [[Configuration Settings]]_
 
-_ForScripting documentation, visit [[Scripting]]_
+_For scripting documentation, visit [[Scripting]]_
