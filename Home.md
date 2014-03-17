@@ -2,9 +2,9 @@
 
 _Welcome to the Clutch wiki!_
 
-**Latest Clutch version: [1.4.1](https://github.com/KJCracks/Clutch/releases/tag/1.4.1)**
+**Latest Clutch version: [1.4.3](https://github.com/KJCracks/Clutch/releases/tag/1.4.3)**
 
-**Latest Clutch development version: none**
+**Latest Clutch development version: [1.4.3-git2](https://github.com/KJCracks/Clutch/releases/tag/1.4.3-git2)**
 
 
 
