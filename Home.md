@@ -13,7 +13,7 @@ _Welcome to the Clutch wiki!_
 ## Getting started
 
 ### Releases
-1. Download Clutch
+1. [Download Clutch](https://github.com/KJCracks/Clutch/releases/latest)
 2. Copy Clutch to /usr/bin/ and `chmod 755 /usr/bin/Clutch`
 2. Run the configuration utility `Clutch -c`
 3. Get cracking!
