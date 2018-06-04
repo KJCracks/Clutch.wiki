@@ -1,3 +1,5 @@
+_Note: this may no longer be relevant._
+
 This page describes the basics of the swap swap attack used in iOS application cracking.
 
 The swap swap attack allows you to crack architectures compiled for a older instruction set, the basics of the attack is as follows:
